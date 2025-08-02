@@ -45,10 +45,10 @@ lib/
 ### 🔒 Validation in Action
 
 - If the email or password fields are left empty, the form displays an error:
-  ![Empty Fields](screenshots/validation_empty_fields.png)
+  ![Empty Fields](screenshots/validation_empty_fields.jpeg)
 
 - If the email format is incorrect:
-  ![Invalid Email](screenshots/validation_invalid_email.png)
+  ![Invalid Email](screenshots/validation_invalid_email.jpeg)
 
 ---
 
@@ -64,7 +64,7 @@ This ensures great UX on phones, tablets, and in portrait/landscape modes.
 
 Here’s how the login screen looks on a typical mobile device:
 
-![Login UI](screenshots/login_screen.png)
+![Login UI](screenshots/login_screen.jpeg)
 
 ---
 
